@@ -6,13 +6,16 @@ Generation:
 Round Stock | Diameter 100mm | Length 600mm
 
 Operations:
+
+1
 Turn Diameter 70mm from 0mm - 90mm and 510mm - 600mm
 
-Offset 70x 0Y
+2
+Offset 70x 0Y |
 Turn Diameter 30mm from 110mm - 190mm and 410mm - 490mm
 
-
-Offset -70x 0Y
+3
+Offset -70x 0Y |
 Turn Diameter 30mm from 210mm - 290mm and 310mm - 390mm
 
 
