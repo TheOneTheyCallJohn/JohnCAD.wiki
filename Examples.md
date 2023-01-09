@@ -35,8 +35,10 @@ Operations:
 1
 Lathe > Turn > Diameter 6.3mm from 6.3mm - 45mm
 
+2
 Lathe > Thread > Inner Diameter 4.5mm | Outer Diameter 6.3mm | 1.8 mm between threads | from 19mm - 45mm
 
+3
 Mill > Slot > Bit Diameter 2.0mm | Bit Depth 2.0mm | Horizontal (and Vertical for + shape) | Y = 6.5mm
 
 May take several minutes to generate.
