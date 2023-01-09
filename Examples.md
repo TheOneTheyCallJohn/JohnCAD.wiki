@@ -41,3 +41,5 @@ Mill > Slot > Bit Diameter 2.0mm | Bit Depth 2.0mm | Horizontal (and Vertical fo
 May take several minutes to generate.
 
 ![image](https://user-images.githubusercontent.com/66700961/211241472-bb532402-56e1-467f-94b8-62f02ca172ba.png)
+
+Righty Loosy
