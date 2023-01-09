@@ -27,17 +27,17 @@ The precision can be upped as needed. However, it will take much longer to creat
 
 ## Bolt
 Generation:
-Precision 1/10mm | Round Stock | Diameter 25mm | Length 52mm
+Precision 1/10mm | Round Stock | Diameter 13mm | Length 45mm
 
 Operations:
 
 1
-Lathe > Turn > Diameter 20mm from 0mm - 50mm
+Lathe > Turn > Diameter 6.3mm from 6.3mm - 45mm
 
-Lathe > Thread > Inner Diameter 17.5mm | Outer Diameter 20mm | 1.8 mm between threads | from 0mm - 56mm
+Lathe > Thread > Inner Diameter 4.5mm | Outer Diameter 6.3mm | 1.8 mm between threads | from 19mm - 45mm
+
+Mill > Slot > Bit Diameter 2.0mm | Bit Depth 2.0mm | Horizontal (and Vertical for + shape) | Y = 6.5mm
 
 May take several minutes to generate.
 
-![image](https://user-images.githubusercontent.com/66700961/211210977-7e8ea0f0-9038-4768-9a7d-adf0cc32541d.png)
-
-Hope you brought pliers!
+![image](https://user-images.githubusercontent.com/66700961/211241472-bb532402-56e1-467f-94b8-62f02ca172ba.png)
