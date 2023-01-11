@@ -26,7 +26,7 @@ The precision can be upped as needed. However, it will take much longer to creat
 
 
 
-## Bolt
+## Screw
 Generation:
 Precision 1/10mm | Round Stock | Diameter 13mm | Length 45mm
 
@@ -46,3 +46,14 @@ May take several minutes to generate.
 ![image](https://user-images.githubusercontent.com/66700961/211241472-bb532402-56e1-467f-94b8-62f02ca172ba.png)
 
 Righty Loosy
+
+## Square Nut
+Generation:
+Precision 1/10mm | Round Stock | Top 13mm x 13mm | Depth 6mm
+
+1
+Lathe > Turn > Diameter 150mm from 0mm - 13mm
+
+2
+Lathe > Thread >
+
