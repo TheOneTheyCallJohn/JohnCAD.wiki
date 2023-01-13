@@ -1,4 +1,4 @@
-ALL STLS VIEWED IN CURA
+ALL STLS VIEWED IN CURA, JohnCAD dosent get a 3d interface.
 
 
 ## Crank Shaft
