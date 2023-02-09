@@ -57,3 +57,15 @@ Lathe > Turn > Diameter 150mm from 0mm - 13mm
 2
 Lathe > Thread >
 
+
+
+
+## Heat Sink
+Generation:
+Precision 1/1 mm | Bar Stock | 55mm x 55mm x 40mm
+
+1
+Mill > Slot | Depth 30 mm | Horozontal | 0 - 5 mm  | 10 - 15 mm | 20 - 25mm | 30 - 35mm | 40 - 45mm | 50 - 55mm |
+
+![image](https://user-images.githubusercontent.com/66700961/217890660-bfbb28ab-d1cf-42c3-acbe-7bf34d002d4b.png)
+
